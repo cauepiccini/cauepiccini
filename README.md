@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou o Cauê Piccini
 
-Desenvolvedor full stack especialista em criar soluções práticas e personalizadas — de apps mobile e sistemas web modernos a ERPs robustos.
+Desenvolvedor full stack especialista em criar soluções práticas e personalizadas — de apps mobile e sistemas web modernos a CRMs robustos.
 
 > 🧠 Transformo ideias em sistemas funcionais e intuitivos com lógica, performance e o melhor visual.
 
@@ -9,7 +9,7 @@ Desenvolvedor full stack especialista em criar soluções práticas e personaliz
 ## 🌱 Mollitiam Development
 
 Desenvolvimento sob demanda com base em necessidade, planejamento e arquitetura.  
-👉 [Acesse o site da Mollitiam](https://mollitiamdevelopment.great-site.net) 
+👉 [Acesse o site da Mollitiam](https://mollitiam.com.br) 
 ---
 
 ## 🚀 Principais Tecnologias
@@ -54,7 +54,7 @@ Desenvolvimento sob demanda com base em necessidade, planejamento e arquitetura.
 | **Mollitiam** | Site Institucional da MOLLITIAM | [Ver no GitHub](https://github.com/cauepiccini/MollitiamInstitucional) | 
 | **Mais Barato** | App para comparação de preços, disponível na [App Store](https://apps.apple.com/br/app/mais-barato/id6746170601?l=en-GB) | [Ver no GitHub](https://github.com/cauepiccini/MaisBarato) |
 | **Menu Musical** | Plataforma interativa para pedidos de música em eventos | [Ver no GitHub](https://github.com/cauepiccini/MenuMusical) |
-| **ERP Modelo** | Template base para sistemas de gestão empresarial | [Ver no GitHub](https://github.com/cauepiccini/ERP-Planejamento-de-Recursos-Empresariais) | 
+| **CRM Lite** | Template base para sistemas de gestão empresarial | [Ver no GitHub](https://github.com/cauepiccini/CRMLite) | 
 
 ---
 
@@ -62,7 +62,7 @@ Desenvolvimento sob demanda com base em necessidade, planejamento e arquitetura.
 
 <a href="mailto:cauepiccini@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/cau%C3%AA-piccini-ba31b2186/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://mollitiamdevelopment.great-site.net"><img src="https://img.shields.io/badge/-Mollitiam-%230077B5?style=for-the-badge&logoColor=white" /></a>
+<a href="https://mollitiam.com.br"><img src="https://img.shields.io/badge/-Mollitiam-%230077B5?style=for-the-badge&logoColor=white" /></a>
 
 ---
 
