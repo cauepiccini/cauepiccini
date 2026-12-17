@@ -23,19 +23,18 @@ Em 2025 fundei a Mollitiam. A gente começa pelo que a empresa já tem, entende 
 
 ## O que a Mollitiam faz
 
-- Integração e automação de sistemas
-- Sistemas internos e web apps
-- Sites, landing pages e áreas logadas
-- MVP SaaS e aplicativos mobile
-- Manutenção e suporte
-- Consultoria em tecnologia, LGPD e segurança, e revisão de código, inclusive código gerado com IA
+<p align="center">
+  <img src="assets/servicos.png" width="100%" alt="Integração e automação, sistemas internos, sites e áreas logadas, MVP SaaS, aplicativos mobile, manutenção e suporte, consultoria tech com diagnóstico, LGPD, segurança e revisão de código." />
+</p>
 
 <br />
 
 ## Projetos
 
-- [Sirius On](https://mollitiam.com.br/work/sirius-on/)
-- [CRM Lite](https://mollitiam.com.br/work/crm-lite/)
+<p align="center">
+  <a href="https://mollitiam.com.br/work/sirius-on/"><img src="assets/projeto-sirius-on.png" width="49%" alt="Sirius On, site e portal do cliente para produtora" /></a>
+  <a href="https://mollitiam.com.br/work/crm-lite/"><img src="assets/projeto-crm-lite.png" width="49%" alt="CRM Lite, gestão de clientes, projetos e indicadores" /></a>
+</p>
 
 <br />
 
