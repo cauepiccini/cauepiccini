@@ -23,9 +23,51 @@ Em 2025 fundei a Mollitiam. A gente começa pelo que a empresa já tem, entende 
 
 ## O que a Mollitiam faz
 
-<p align="center">
-  <img src="assets/servicos.png" width="100%" alt="Integração e automação, sistemas internos, sites e áreas logadas, MVP SaaS, aplicativos mobile, manutenção e suporte, consultoria tech com diagnóstico, LGPD, segurança e revisão de código." />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>01</b></sub>
+      <h3>Integração e automação</h3>
+      <p>Sistemas conversando sem retrabalho, com a informação passando de um para o outro sozinha.</p>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>02</b></sub>
+      <h3>Sistemas internos</h3>
+      <p>Web apps feitos para a rotina da empresa, em torno do processo real de quem opera.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>03</b></sub>
+      <h3>Sites e áreas logadas</h3>
+      <p>Presença pública para o cliente e portal com login para quem precisa acessar.</p>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>04</b></sub>
+      <h3>MVP SaaS</h3>
+      <p>Produto para validar com plano antes, construído sobre Discovery e contas no seu nome.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>05</b></sub>
+      <h3>Aplicativos mobile</h3>
+      <p>iOS e Android testados em celulares reais e publicados na conta do cliente.</p>
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>06</b></sub>
+      <h3>Manutenção e suporte</h3>
+      <p>Sistema cuidado depois da entrega, com monitoramento, correção e atualização de segurança.</p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <sub><b>07</b></sub>
+      <h3>Consultoria tech</h3>
+      <p>Diagnóstico, LGPD, segurança e revisão de código, inclusive código gerado com IA. Orientação técnica antes, durante ou no lugar do código.</p>
+    </td>
+  </tr>
+</table>
 
 <br />
 
